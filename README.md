@@ -1,0 +1,1 @@
+# TYNKR Releases\n\nDownload the latest TYNKR installers from the [Releases](../../releases) page.
